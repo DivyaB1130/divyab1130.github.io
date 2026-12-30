@@ -200,7 +200,8 @@ function openLightbox(media, k, opener) {
   const go = (n) => {
     k = (n + media.length) % media.length;
     img.src = media[k].src; img.alt = media[k].alt;
-    cap.innerHTML = t(media[k].caption);
+    cap.innerHTML = t(media[k].caption) + (media[k].full
+      ? ` <a class="lightbox__full mono" href="${esc(media[k].full)}" target="_blank" rel="noopener">Open full resolution ↗</a>` : '');
     count.textContent = many ? `${k + 1} / ${media.length}` : '';
   };
   box.onclick = (e) => {

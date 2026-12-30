@@ -418,6 +418,7 @@ main > section, .contact { padding: clamp(64px, 10vw, 128px) calc(var(--gutter) 
 .lightbox__figure img { max-width: 100%; max-height: calc(100svh - 110px); object-fit: contain; background: #fff; border-radius: 3px; box-shadow: 0 20px 60px rgba(0,0,0,.4); }
 .lightbox__figure figcaption { color: #f3efe7; margin-top: 10px; font-size: 1rem; }
 .lightbox__count { color: #cfc8bb; margin-left: 8px; }
+.lightbox__full { color: #f3efe7; margin-left: 8px; font-size: .8125rem; text-underline-offset: 3px; }
 .lightbox__nav { position: absolute; top: 45%; width: 48px; height: 48px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); color: #17150f; font-size: 2rem; line-height: 1; cursor: pointer; }
 .lightbox__nav--prev { left: -8px; } .lightbox__nav--next { right: -8px; }
 .lightbox__close { top: -14px; right: -10px; }
