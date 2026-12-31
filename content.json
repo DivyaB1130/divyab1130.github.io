@@ -661,11 +661,11 @@
     {
       "symbol": "Mt",
       "name": "Math Team",
-      "year": "2024",
+      "year": "",
       "group": "recognition",
-      "detail": "St. Andrew's Team A won 1st place in the Middletown, Delaware area in 2024.",
+      "detail": "St. Andrew's Math Team won 1st place in the Middletown, Delaware area.",
       "details": [
-        "Competes in two to three tournaments a year with St. Andrew’s Math Team, solving advanced problems with teammates under timed conditions. Team A won 1st place in the Middletown, Delaware area in 2024."
+        "Competes in two to three tournaments a year with St. Andrew’s Math Team, solving advanced problems with teammates under timed conditions. The team won 1st place in the Middletown, Delaware area."
       ],
       "impact": "Solving hard problems under time pressure, as a team.",
       "related": [],
@@ -899,7 +899,7 @@
       {
         "role": "Math Team",
         "category": "Academic",
-        "text": "Competes in two to three tournaments a year, solving advanced math problems with the team under timed conditions. Team A won 1st place in the Middletown, Delaware area in 2024."
+        "text": "Competes in two to three tournaments a year, solving advanced math problems with the team under timed conditions. The team won 1st place in the Middletown, Delaware area."
       }
     ],
     "skills": [

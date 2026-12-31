@@ -153,7 +153,7 @@ export function renderElements({ elements, projects, documents }, openProject) {
       <header class="ed__head">
         <p class="elements__detail-symbol" aria-hidden="true">${sym(e)}</p>
         <div>
-          <p class="mono elements__detail-meta">${esc(e.group)} · ${t(e.year)}${e.status ? ` · ${esc(e.status)}` : ''}</p>
+          <p class="mono elements__detail-meta">${esc(e.group)}${e.year ? ` · ${t(e.year)}` : ''}${e.status ? ` · ${esc(e.status)}` : ''}</p>
           <h3>${t(e.name)}</h3>
           <p class="ed__lead">${t(e.detail)}</p>
         </div>
