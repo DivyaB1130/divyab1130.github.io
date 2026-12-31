@@ -89,7 +89,7 @@ assets/media/       WebP images for the Achievements tiles (from Divya's own sli
 
 ### Verified (local, 8 Oct 2026)
 - Lighthouse (mobile, uncompressed local server): Performance 97, Accessibility 100, Best Practices 100, SEO 100. CLS 0, total weight about 223 KB on first load. On GitHub Pages, compression makes it smaller still.
-- Contrast sweep: pH 0–14 in steps of 0.05, light and dark, 0 failures.
+- Contrast sweep: pH 0-14 in steps of 0.05, light and dark, 0 failures.
 - No console errors. Keyboard open/close, dark switch, all three demos, print view, `hideTodos` mode and 390px mobile with no horizontal scroll were all checked.
 
 ---

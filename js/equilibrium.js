@@ -25,7 +25,7 @@ function mixed(dTA) {
   const pH = bisect((p) => ta(10 ** -p, DIC0) - (TA0 + dTA), 4, 12);
   return { pH, dic: DIC0 };
 }
-// State after air–sea re-equilibration (CO₂(aq) back to baseline).
+// State after air-sea re-equilibration (CO₂(aq) back to baseline).
 function equilibrated(dTA) {
   const pH = bisect((p) => { const h = 10 ** -p; return ta(h, CO2_0 / alphas(h)[0]) - (TA0 + dTA); }, 4, 12);
   return { pH, dic: CO2_0 / alphas(10 ** -pH)[0] };

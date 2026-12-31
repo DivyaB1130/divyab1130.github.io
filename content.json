@@ -68,7 +68,7 @@
       ],
       "question": "Can adding alkalinity to seawater safely pull carbon dioxide out of the air, and can anyone prove that it worked?",
       "method": "With Una, synthesized the current literature: the carbonate chemistry (how added base shifts the CO₂ ⇌ HCO₃⁻ ⇌ CO₃²⁻ equilibrium and lowers seawater pCO₂), geological analogues such as silicate weathering and the recovery after the PETM, three delivery routes (mineral dispersal, electrochemical splitting, alkaline industrial waste), the ecological risks to marine life from impurities and local pH spikes, the first permitted field trials, monitoring technology, and cost and scale estimates.",
-      "result": "The chemistry is well understood, but measurement is the bottleneck. Total-alkalinity sensors are not yet reliably available, so trials depend on robots and models to follow a plume through open water. In the sources reviewed, about 730 tonnes of CO₂ removal had been verified worldwide, against a theoretical potential of billions of tonnes per year. Costs were roughly $250–850 per tonne, with projections of $50–160.",
+      "result": "The chemistry is well understood, but measurement is the bottleneck. Total-alkalinity sensors are not yet reliably available, so trials depend on robots and models to follow a plume through open water. In the sources reviewed, about 730 tonnes of CO₂ removal had been verified worldwide, against a theoretical potential of billions of tonnes per year. Costs were roughly $250-850 per tonne, with projections of $50-160.",
       "impact": "Coastal ecosystems and the people who depend on them carry the local risks of a pH shift. Honest monitoring is what makes the approach fair, not just effective.",
       "links": [],
       "demo": "equilibrium",
@@ -81,7 +81,7 @@
       "title": "Why Cattails Stop at the Shoreline",
       "short": "Cattails",
       "kicker": "Field study",
-      "date": "April–May 2024",
+      "date": "April-May 2024",
       "setting": "Curiosity Quest Night",
       "collaborators": "with Josephine",
       "domains": [
@@ -94,7 +94,7 @@
         }
       ],
       "question": "Cattails crowd the edges of the retention pond but never reach the middle. Why?",
-      "method": "Tested depth first: measured 80–106 cm at cattail sites and compared against peers' bathymetric map of the pond. Depth did not explain the pattern. Then designed a probe (after rejecting prototypes that were too flexible or too blunt) and recorded the force needed to push it into the pond bottom across four zones, coding readings below 40 N, 40–50 N, and 50 N or more.",
+      "method": "Tested depth first: measured 80-106 cm at cattail sites and compared against peers' bathymetric map of the pond. Depth did not explain the pattern. Then designed a probe (after rejecting prototypes that were too flexible or too blunt) and recorded the force needed to push it into the pond bottom across four zones, coding readings below 40 N, 40-50 N, and 50 N or more.",
       "result": "Cattails grew where the bottom was soft and mucky, and depth was ruled out. The project won Curiosity Quest Night in May 2024. The next open question: why are the near-shore zones soft in the first place?",
       "impact": "Retention ponds exist to slow and clean stormwater for the neighborhoods around them. Knowing where wetland plants can take root helps the people who design and care for these ponds.",
       "links": []
@@ -244,7 +244,7 @@
       "title": "Accent Magazine",
       "short": "Accent magazine",
       "kicker": "Editor-in-Chief, Issues 04 & 05",
-      "date": "2024–2026",
+      "date": "2024-2026",
       "setting": "Asian Student Union, St. Andrew's School",
       "collaborators": "with fellow ASU co-heads; 19 student contributors in Issue 04, 11 in Issue 05",
       "domains": [
@@ -253,7 +253,7 @@
       "status": [],
       "question": "What does it mean to be Asian in 21st-century America, told by the students living it?",
       "method": "Created, edited and designed two editions of the ASU art and literary magazine, collecting student art, poetry and personal writing. Also contributed a poem, “Unboxed.”",
-      "result": "Two published editions (2024–25 and 2025–26). Alongside the magazine, ASU raised $500 for relief efforts after anti-Asian violence.",
+      "result": "Two published editions (2024-25 and 2025-26). Alongside the magazine, ASU raised $500 for relief efforts after anti-Asian violence.",
       "impact": "In the magazine's own words: “By sharing our voices, we become more resilient and powerful.”",
       "links": [],
       "documents": [
@@ -288,12 +288,12 @@
     ],
     "community": [
       {
-        "year": "2023–",
+        "year": "2023-present",
         "title": "Model United Nations",
         "text": "Rose from Vice Chair to Chair to Crisis Director. Attended NAIMUN twice."
       },
       {
-        "year": "2024–",
+        "year": "2024-present",
         "title": "Asian Student Union, co-head",
         "text": "Co-led for three years: cultural events, discussions and a $500 fundraiser for relief after anti-Asian violence."
       },
@@ -303,14 +303,14 @@
         "text": "Editor-in-Chief and designer of the fourth edition."
       },
       {
-        "year": "2023–",
+        "year": "2023-present",
         "title": "Student Diversity Committee, senior leader & co-head",
         "text": "Planned speakers, films and cultural fairs with the Dean of Inclusion. Attended three DEI conferences and co-facilitated a workshop on book censorship."
       },
       {
-        "year": "2023–",
+        "year": "2023-present",
         "title": "Youth mentoring",
-        "text": "Three years mentoring 20–25 elementary students with special needs through recess and activities."
+        "text": "Three years mentoring 20-25 elementary students with special needs through recess and activities."
       },
       {
         "year": "2026",
@@ -414,7 +414,7 @@
       "detail": "Poster on ocean alkalinity enhancement presented at the International Young Researchers' Conference (IYRC), Winter 2026.",
       "details": [
         "Accepted to the International Young Researchers’ Conference (IYRC), Winter 2026, where Divya presented the poster in December 2026. It is based on the OAE synthesis with Una.",
-        "It sets the chemistry next to the economics. In the sources reviewed, removal cost about $250–850 per tonne of CO₂, with projections of $50–160, and only about 730 tonnes had been verified worldwide against a theoretical potential of billions of tonnes per year."
+        "It sets the chemistry next to the economics. In the sources reviewed, removal cost about $250-850 per tonne of CO₂, with projections of $50-160, and only about 730 tonnes had been verified worldwide against a theoretical potential of billions of tonnes per year."
       ],
       "impact": "Whether OAE can matter for the climate depends as much on verification, cost and funding as on the reaction itself.",
       "related": [
@@ -452,7 +452,7 @@
       "name": "The Planned Partition",
       "year": "2026",
       "group": "publication",
-      "detail": "AS Research Seminar paper on caste, religion and colonial policy in Punjab, 1858–1947.",
+      "detail": "AS Research Seminar paper on caste, religion and colonial policy in Punjab, 1858-1947.",
       "details": [
         "A 21-page AS Research Seminar paper (May 2026), including bibliography. It argues that after the 1857 rebellion, British policy in Punjab turned a diverse population into rigid political communities.",
         "Its central primary source is the 573-page 1881 Census of Panjab, read alongside the Indian Councils Act of 1909, Mountbatten’s June 1947 broadcast, 1947 newspaper reports of the train massacres, and oral histories from Stanford’s 1947 Partition archive."
@@ -464,7 +464,7 @@
       "media": [
         {
           "src": "assets/media/partition-title.webp",
-          "alt": "Title page: The Planned Partition: Caste and Religion in a Divided Punjab, 1858–1947",
+          "alt": "Title page: The Planned Partition: Caste and Religion in a Divided Punjab, 1858-1947",
           "caption": "Title page"
         },
         {
@@ -510,7 +510,7 @@
       "group": "publication",
       "detail": "Editor-in-Chief and designer, Asian Student Union art and literary magazine.",
       "details": [
-        "Editor-in-Chief and designer of the fourth edition (2024–25) of *Accent*, the Asian Student Union’s art and literary magazine, with work from 19 student contributors: poetry, chapel talks, photography and art.",
+        "Editor-in-Chief and designer of the fourth edition (2024-25) of *Accent*, the Asian Student Union’s art and literary magazine, with work from 19 student contributors: poetry, chapel talks, photography and art.",
         "That year Divya was also an ASU co-head, helping run events from the ramen function to *Crazy Rich Asians*, and contributed her own poem, “Unboxed.”"
       ],
       "impact": "In the magazine’s own words, *Accent* “tells the stories of Asians and Asian Americans living in the United States,” giving students a place to put their identities in their own words.",
@@ -520,7 +520,7 @@
       "media": [
         {
           "src": "assets/media/accent04-cover.webp",
-          "alt": "Cover of Accent, Issue 04, 2024–2025",
+          "alt": "Cover of Accent, Issue 04, 2024-2025",
           "caption": "Cover, Issue 04"
         },
         {
@@ -546,7 +546,7 @@
       "group": "publication",
       "detail": "Editor-in-Chief and designer, second edition.",
       "details": [
-        "Editor-in-Chief and designer of the fifth edition (2025–26) of *Accent*, in her second year as ASU co-head.",
+        "Editor-in-Chief and designer of the fifth edition (2025-26) of *Accent*, in her second year as ASU co-head.",
         "In her letter she points to how the group grew that year, from the annual ramen function to Asian Sensations and the Cultural Fair."
       ],
       "impact": "Two consecutive editions kept a student-run space for Asian and Asian American voices on campus going, and growing.",
@@ -579,9 +579,9 @@
       "name": "“Unboxed” (poem)",
       "year": "2025",
       "group": "publication",
-      "detail": "Original poem by Divya, published in Accent, Issue 04 (2024–25).",
+      "detail": "Original poem by Divya, published in Accent, Issue 04 (2024-25).",
       "details": [
-        "An original poem published in *Accent*, Issue 04 (2024–25). It pushes back on the boxes people put her in, drawing on Bhangra, chai steeped with memory, and the meaning of her name.",
+        "An original poem published in *Accent*, Issue 04 (2024-25). It pushes back on the boxes people put her in, drawing on Bhangra, chai steeped with memory, and the meaning of her name.",
         "It closes: “Call me what you want, I’ll still rise, / Feet to the drum, fire in my eyes.”"
       ],
       "impact": "The same question that runs through her history research, how categories get assigned to people, told in the first person.",
@@ -603,7 +603,7 @@
       "symbol": "Kw",
       "isotope": "×4",
       "name": "Kode With Klossy",
-      "year": "2023–26",
+      "year": "2023-26",
       "group": "program",
       "detail": "Four summers: Website Development (2023), Mobile App Development (2024), Data Science (2025), AI & Machine Learning (2026).",
       "details": [
@@ -661,7 +661,7 @@
     {
       "symbol": "Mt",
       "name": "Math Team",
-      "year": "2023–",
+      "year": "2023-present",
       "group": "recognition",
       "detail": "St. Andrew's Math Team won 1st place in the Middletown, Delaware area.",
       "details": [
@@ -674,7 +674,7 @@
     {
       "symbol": "Mu",
       "name": "Model UN",
-      "year": "2023–",
+      "year": "2023-present",
       "group": "recognition",
       "detail": "Vice Chair → Chair → Crisis Director. Chaired a 15-delegate committee and attended NAIMUN twice.",
       "details": [
@@ -704,7 +704,7 @@
       "detail": "Won Curiosity Quest Night (May 2024) with Josephine, for the cattails field study.",
       "details": [
         "With Josephine, spent April and May 2024 asking why cattails ring the retention pond but never reach its middle.",
-        "Depth readings (80–106 cm) and a peer bathymetric map ruled out depth. So they built a probe, after rejecting prototypes that were too flexible or too blunt, and measured the force needed to push into the pond bottom across four zones. The project won Curiosity Quest Night in May 2024."
+        "Depth readings (80-106 cm) and a peer bathymetric map ruled out depth. So they built a probe, after rejecting prototypes that were too flexible or too blunt, and measured the force needed to push into the pond bottom across four zones. The project won Curiosity Quest Night in May 2024."
       ],
       "impact": "Retention ponds exist to slow and clean stormwater. Knowing where wetland plants can take root helps the people who design and care for them.",
       "related": [
@@ -746,7 +746,7 @@
     {
       "symbol": "Cp",
       "name": "Calder Prize",
-      "year": "III Form",
+      "year": "2024",
       "group": "recognition",
       "detail": "Awarded at St. Andrew’s School to two III Form students for good scholarship and a commitment to the service of others.",
       "details": [
@@ -758,7 +758,7 @@
     {
       "symbol": "Dw",
       "name": "Dwight L. Wilson Scholar",
-      "year": "",
+      "year": "2023",
       "group": "recognition",
       "detail": "Named the Dwight L. Wilson Scholar by SEEDS: Access Changes Everything.",
       "details": [
@@ -825,7 +825,7 @@
       {
         "prompt": "Methane traps ~80× more heat than CO₂ over 20 years. CO₂ is still the bigger long-term threat because…",
         "options": [
-          "methane breaks down in roughly 7–12 years, while CO₂ accumulates for generations",
+          "methane breaks down in roughly 7-12 years, while CO₂ accumulates for generations",
           "CO₂ absorbs high-energy sunlight that methane can't"
         ],
         "answer": 0,
@@ -866,7 +866,7 @@
         "detail": "Research at Harvard, July 2026, with Una, guided by Ruth Tweedy (Harvard doctoral candidate). Poster presented at SCCUR 2026 (San Diego State University, November 21, 2026) and at IYRC Winter 2026 (December 2026)."
       },
       {
-        "title": "The Planned Partition: Caste and Religion in a Divided Punjab, 1858–1947",
+        "title": "The Planned Partition: Caste and Religion in a Divided Punjab, 1858-1947",
         "detail": "AS Research Seminar paper, May 2026."
       },
       {
@@ -908,7 +908,7 @@
       {
         "role": "Youth Mentoring",
         "category": "Community Service",
-        "text": "Mentored 20–25 elementary students with special needs for three years through recess and activities."
+        "text": "Mentored 20-25 elementary students with special needs for three years through recess and activities."
       },
       {
         "role": "Senior Cardinal Ambassador & Admissions Intern",
@@ -918,7 +918,7 @@
       {
         "role": "Yearbook Club, Leader",
         "category": "Journalism / Publication",
-        "text": "Leads 25–30 students: teaches page design, assigns and reviews pages, and coordinates with every department."
+        "text": "Leads 25-30 students: teaches page design, assigns and reviews pages, and coordinates with every department."
       },
       {
         "role": "Math Team",
@@ -969,7 +969,7 @@
     {
       "id": "partition-paper",
       "kind": "Research paper",
-      "title": "The Planned Partition: Caste and Religion in a Divided Punjab, 1858–1947",
+      "title": "The Planned Partition: Caste and Religion in a Divided Punjab, 1858-1947",
       "file": "assets/docs/planned-partition.pdf",
       "pages": 21,
       "by": "Divya Bhatia"
@@ -985,7 +985,7 @@
     {
       "id": "accent-04",
       "kind": "Magazine",
-      "title": "Accent, Issue 04 (2024–25)",
+      "title": "Accent, Issue 04 (2024-25)",
       "file": "assets/docs/accent-issue-04.pdf",
       "pages": 60,
       "by": "Asian Student Union · Divya Bhatia, Editor-in-Chief"
@@ -993,7 +993,7 @@
     {
       "id": "accent-05",
       "kind": "Magazine",
-      "title": "Accent, Issue 05 (2025–26)",
+      "title": "Accent, Issue 05 (2025-26)",
       "file": "assets/docs/accent-issue-05.pdf",
       "pages": 25,
       "by": "Asian Student Union · Divya Bhatia, Editor-in-Chief"

@@ -4,7 +4,7 @@
 // until they meet WCAG AA against the current background, so contrast holds
 // at every point of the gradient by construction.
 
-// Universal indicator reference colours, pH 0–14.
+// Universal indicator reference colours, pH 0-14.
 const INDICATOR = [
   '#D7191C', '#E52421', '#EE3B23', '#F26724', '#F7941D', '#F8C611', '#D8DC2A',
   '#4DB74A', '#22B46B', '#0AA9A6', '#3D8CCB', '#3853A4', '#5A51A2', '#63459D', '#462C83',
