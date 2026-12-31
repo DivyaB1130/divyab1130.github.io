@@ -226,6 +226,7 @@ main > section, .contact { padding: clamp(64px, 10vw, 128px) calc(var(--gutter) 
 .network__list { display: none; list-style: none; padding: 0; margin: 0; }
 .network__courses { display: grid; gap: 6px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: var(--radius); }
 .network__courses-label { color: var(--muted); }
+.network__courses .bond-tag { white-space: normal; border-radius: 11px; }
 .only-touch { display: none; }
 
 /* bond tags (shared) */

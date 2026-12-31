@@ -161,7 +161,7 @@ export function initNetwork(content, openProject) {
 
   // Course nodes: small dots in a column beside their field. Projects are the
   // practical side of a field, courses the theory behind it. Not interactive.
-  const COURSE_Y = { chem: [245], bio: [318, 352, 386, 420] };
+  const COURSE_Y = { chem: [222, 250, 284], bio: [334, 362, 390, 418] };
   const cNodes = courses.map((c, i) => {
     const k = courses.slice(0, i).filter((o) => o.domain === c.domain).length;
     const ys = COURSE_Y[c.domain];
@@ -172,7 +172,7 @@ export function initNetwork(content, openProject) {
     g.setAttribute('role', 'img');
     g.setAttribute('aria-label', `Course: ${c.label} (${label(c.domain)})`);
     g.style.setProperty('--c', `var(--c-${c.domain})`);
-    g.innerHTML = `<circle r="7" class="node__dot"/><text class="node__course" x="16" dy="0.35em">${esc(c.label)}</text>`;
+    g.innerHTML = `<circle r="7" class="node__dot"/>${(c.lines || [c.label]).map((ln, j, all) => `<text class="node__course" x="16" y="${(j - (all.length - 1) / 2) * 16}" dy="0.35em">${esc(ln)}</text>`).join('')}`;
     svg.append(g);
     const line = document.createElementNS(NS, 'line');
     line.setAttribute('class', 'bond bond--course');

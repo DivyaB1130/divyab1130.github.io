@@ -43,7 +43,19 @@
   ],
   "courses": [
     {
+      "label": "Chemistry",
+      "domain": "chem"
+    },
+    {
       "label": "AS Chemistry",
+      "domain": "chem"
+    },
+    {
+      "label": "The Chemistry of a Human Earth, Harvard Summer School",
+      "lines": [
+        "The Chemistry of a",
+        "Human Earth (Harvard)"
+      ],
       "domain": "chem"
     },
     {
