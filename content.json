@@ -663,9 +663,9 @@
       "name": "Math Team",
       "year": "2024",
       "group": "recognition",
-      "detail": "St. Andrew's Team A placed 1st at the 2024 regional math competition.",
+      "detail": "St. Andrew's Team A won 1st place in the Middletown, Delaware area in 2024.",
       "details": [
-        "Competed in local math tournaments with St. Andrew’s Math Team. Team A placed 1st at the 2024 regional competition."
+        "Competes in two to three tournaments a year with St. Andrew’s Math Team, solving advanced problems with teammates under timed conditions. Team A won 1st place in the Middletown, Delaware area in 2024."
       ],
       "impact": "Solving hard problems under time pressure, as a team.",
       "related": [],
@@ -899,7 +899,7 @@
       {
         "role": "Math Team",
         "category": "Academic",
-        "text": "Competed in local math tournaments. Team A placed 1st regionally in 2024."
+        "text": "Competes in two to three tournaments a year, solving advanced math problems with the team under timed conditions. Team A won 1st place in the Middletown, Delaware area in 2024."
       }
     ],
     "skills": [
