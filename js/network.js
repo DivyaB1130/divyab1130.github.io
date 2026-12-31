@@ -34,7 +34,9 @@ function layout(domains, projects) {
       for (const d of n.p.domains) {
         const [dx, dy] = [DOMAIN_POS[d][0] - n.x, DOMAIN_POS[d][1] - n.y];
         const dist = Math.hypot(dx, dy) || 1;
-        const k = 0.012 * (dist - 230);
+        // Chemistry and biology bonds are a little shorter and stiffer, so the science work sits near its fields.
+        const sci = d === 'chem' || d === 'bio';
+        const k = (sci ? 0.022 : 0.012) * (dist - (sci ? 200 : 230));
         fx += (dx / dist) * k; fy += (dy / dist) * k;
       }
       // Repulsion from every other node; horizontal distance is weighted to leave room for labels.

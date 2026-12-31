@@ -52,6 +52,7 @@
       "collaborators": "with Una · guided by Ruth Tweedy, Harvard doctoral candidate",
       "domains": [
         "chem",
+        "bio",
         "eng",
         "comm"
       ],
@@ -66,7 +67,7 @@
         }
       ],
       "question": "Can adding alkalinity to seawater safely pull carbon dioxide out of the air, and can anyone prove that it worked?",
-      "method": "With Una, synthesized the current literature: the carbonate chemistry (how added base shifts the CO₂ ⇌ HCO₃⁻ ⇌ CO₃²⁻ equilibrium and lowers seawater pCO₂), geological analogues such as silicate weathering and the recovery after the PETM, three delivery routes (mineral dispersal, electrochemical splitting, alkaline industrial waste), the first permitted field trials, monitoring technology, and cost and scale estimates.",
+      "method": "With Una, synthesized the current literature: the carbonate chemistry (how added base shifts the CO₂ ⇌ HCO₃⁻ ⇌ CO₃²⁻ equilibrium and lowers seawater pCO₂), geological analogues such as silicate weathering and the recovery after the PETM, three delivery routes (mineral dispersal, electrochemical splitting, alkaline industrial waste), the ecological risks to marine life from impurities and local pH spikes, the first permitted field trials, monitoring technology, and cost and scale estimates.",
       "result": "The chemistry is well understood, but measurement is the bottleneck. Total-alkalinity sensors are not yet reliably available, so trials depend on robots and models to follow a plume through open water. In the sources reviewed, about 730 tonnes of CO₂ removal had been verified worldwide, against a theoretical potential of billions of tonnes per year. Costs were roughly $250–850 per tonne, with projections of $50–160.",
       "impact": "Coastal ecosystems and the people who depend on them carry the local risks of a pH shift. Honest monitoring is what makes the approach fair, not just effective.",
       "links": [],
@@ -186,8 +187,8 @@
       "setting": "Kode With Klossy · Website Development",
       "collaborators": "with Audrey, Marine and a third teammate",
       "domains": [
-        "eng",
         "bio",
+        "eng",
         "comm"
       ],
       "status": [],
