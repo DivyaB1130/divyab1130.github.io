@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Divya Bhatia · Equilibrium",
-    "description": "Divya Bhatia studies how chemistry, biology and engineering meet the communities they serve, from ocean alkalinity enhancement to the history of Partition.",
+    "description": "Divya Bhatia studies how chemistry and biology meet the communities they serve, from ocean alkalinity enhancement to the history of Partition.",
     "url": "https://divyab1130.github.io/",
     "ogImage": "https://divyab1130.github.io/assets/og-image.png",
     "hideTodos": false
@@ -11,9 +11,9 @@
     "photo": "assets/headshot.webp",
     "photoAlt": "Portrait of Divya Bhatia",
     "school": "St. Andrew's School, Delaware · Class of 2027",
-    "interests": "Chemical & biological engineering",
+    "interests": "Chemistry & Biology",
     "thesis": "I study how matter moves: carbon into seawater, roots into mud, ideas into communities. And I study who is changed when it does.",
-    "lede": "A high-school researcher working where chemistry, biology and engineering meet the people they affect. Scroll down: like an ocean receiving alkalinity, the page shifts as each piece is added."
+    "lede": "A high-school researcher working where chemistry and biology meet the people they affect. Scroll down: like an ocean receiving alkalinity, the page shifts as each piece is added."
   },
   "domains": [
     {
