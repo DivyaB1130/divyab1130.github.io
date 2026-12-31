@@ -30,8 +30,8 @@
     },
     {
       "id": "eng",
-      "label": "Engineering & Code",
-      "symbol": "En",
+      "label": "Scientific Programming & Computation",
+      "symbol": "Sp",
       "ph": 9.5
     },
     {
@@ -85,8 +85,7 @@
       "setting": "Curiosity Quest Night",
       "collaborators": "with Josephine",
       "domains": [
-        "bio",
-        "eng"
+        "bio"
       ],
       "status": [
         {

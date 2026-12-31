@@ -55,8 +55,26 @@ function layout(domains, projects) {
       n.y = Math.max(70, Math.min(H - 60, n.y + n.vy));
     }
   }
+  // Nudge apart any products whose hex-plus-title boxes would collide.
+  const box = (n) => {
+    const w = 36 + (n.p.short || n.p.title).length * 9.5;
+    return n.x > W * 0.62 ? [n.x - w, n.x + 26] : [n.x - 26, n.x + w];
+  };
+  for (let pass = 0; pass < 60; pass++) {
+    let moved = false;
+    for (const a of nodes) for (const b of nodes) {
+      if (a === b || a.y > b.y) continue;
+      const [a0, a1] = box(a), [b0, b1] = box(b);
+      if (a0 < b1 && b0 < a1 && b.y - a.y < 46) { a.y -= 3; b.y += 3; moved = true; }
+    }
+    for (const n of nodes) n.y = Math.max(70, Math.min(H - 60, n.y));
+    if (!moved) break;
+  }
   return nodes;
 }
+
+// Long field names wrap onto two lines at the ampersand.
+const labelLines = (s) => (s.length > 24 && s.includes(' & ')) ? [s.slice(0, s.indexOf(' & ') + 2), s.slice(s.indexOf(' & ') + 3)] : [s];
 
 const hexPath = (r) => Array.from({ length: 6 }, (_, i) => {
   const a = (Math.PI / 3) * i + Math.PI / 6;
@@ -105,7 +123,7 @@ export function initNetwork(content, openProject) {
       <circle r="50" class="node__ring"/>
       <circle r="40" class="node__core"/>
       <text class="node__symbol" text-anchor="middle" dy="0.35em">${esc(d.symbol)}</text>
-      <text class="node__label" text-anchor="middle" y="${below ? 80 : -66}">${esc(d.label)}</text>`;
+      ${labelLines(d.label).map((ln, j, all) => `<text class="node__label" text-anchor="middle" y="${(below ? 80 : -66 - (all.length - 1) * 16) + j * 16}">${esc(ln)}</text>`).join('')}`;
     svg.append(g);
     return { d, g, x, y, phase: d.ph };
   });
