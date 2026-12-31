@@ -591,9 +591,9 @@ main > section, .contact { padding: clamp(64px, 10vw, 128px) calc(var(--gutter) 
   .resume__list--skills { gap: 1px; }
   .resume__head { border-bottom-color: #000; margin-bottom: 8px; padding-bottom: 6px; }
   .resume__name { font-size: 20pt; margin-bottom: 2px; }
-  .resume__section { margin-top: 9px; break-inside: auto; }
+  .resume__section { margin-top: 7px; break-inside: auto; }
   .resume__h { border-bottom-color: #000; margin-bottom: 4px; padding-bottom: 2px; font-size: 8.5pt; }
-  .resume__list { gap: 4px; }
+  .resume__list { gap: 3px; }
   .resume__entry { break-inside: avoid; }
   .resume__contact a { text-decoration: none; }
   .resume__print-only { display: inline; }

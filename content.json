@@ -964,8 +964,12 @@
     ],
     "skills": [
       {
-        "label": "Science & Lab",
-        "items": "Literature review and research synthesis, experimental design, field data collection, scientific posters"
+        "label": "Laboratory",
+        "items": "Titration, solution preparation and dilution, gravimetric analysis, spectrophotometry, calorimetry"
+      },
+      {
+        "label": "Research",
+        "items": "Literature review and synthesis, experimental design, field data collection, scientific posters"
       },
       {
         "label": "Programming",
