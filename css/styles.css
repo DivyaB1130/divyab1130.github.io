@@ -217,7 +217,15 @@ main > section, .contact { padding: clamp(64px, 10vw, 128px) calc(var(--gutter) 
 .is-focused .node:not(.is-lit) { opacity: .2; }
 .is-focused .bond { opacity: .08; }
 .is-focused .bond.is-lit { opacity: 1; stroke-width: 3.5; }
+.node--course { cursor: default; }
+.node__dot { fill: var(--surface); stroke: var(--c); stroke-width: 2; }
+.node__course { font: 500 14px var(--mono); fill: var(--muted); letter-spacing: .04em; text-transform: uppercase; paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
+.bond--course { stroke-width: 1.5; stroke-dasharray: 2 4; }
+.is-focused .bond--course.is-lit { stroke-width: 2; }
+.node--course.is-lit .node__dot { fill: var(--c); }
 .network__list { display: none; list-style: none; padding: 0; margin: 0; }
+.network__courses { display: grid; gap: 6px; padding: 12px 14px; border: 1px dashed var(--line); border-radius: var(--radius); }
+.network__courses-label { color: var(--muted); }
 .only-touch { display: none; }
 
 /* bond tags (shared) */

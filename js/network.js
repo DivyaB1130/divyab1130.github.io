@@ -82,7 +82,7 @@ const hexPath = (r) => Array.from({ length: 6 }, (_, i) => {
 }).join('') + 'Z';
 
 export function initNetwork(content, openProject) {
-  const { domains, projects } = content;
+  const { domains, projects, courses = [] } = content;
   const svg = document.querySelector('.network__svg');
   const list = document.querySelector('.network__list');
   const label = (id) => domains.find((d) => d.id === id)?.label ?? id;
@@ -95,6 +95,10 @@ export function initNetwork(content, openProject) {
       <span class="network__title">${t(p.title)}</span>
       <span class="network__bonds mono">${p.domains.map((d) => `<span class="bond-tag" style="--c:var(--c-${d})">${esc(label(d))}</span>`).join('')}</span>
     </button></li>`).join('');
+  if (courses.length) {
+    list.insertAdjacentHTML('beforeend', `<li class="network__courses"><span class="mono network__courses-label">Coursework behind them</span>
+      <span class="network__bonds mono">${courses.map((c) => `<span class="bond-tag" style="--c:var(--c-${c.domain})">${esc(c.label)}</span>`).join('')}</span></li>`);
+  }
   list.addEventListener('click', (e) => {
     const b = e.target.closest('[data-open]'); if (b) openProject(b.dataset.open, b);
   });
@@ -155,6 +159,28 @@ export function initNetwork(content, openProject) {
     return { p, g, x: n.x, y: n.y, phase: i * 1.7 };
   });
 
+  // Course nodes: small dots in a column beside their field. Projects are the
+  // practical side of a field, courses the theory behind it. Not interactive.
+  const COURSE_Y = { chem: [245], bio: [318, 352, 386, 420] };
+  const cNodes = courses.map((c, i) => {
+    const k = courses.slice(0, i).filter((o) => o.domain === c.domain).length;
+    const ys = COURSE_Y[c.domain];
+    if (!ys || k >= ys.length) return null;
+    const x = DOMAIN_POS[c.domain][0], y = ys[k];
+    const g = document.createElementNS(NS, 'g');
+    g.setAttribute('class', 'node node--course');
+    g.setAttribute('role', 'img');
+    g.setAttribute('aria-label', `Course: ${c.label} (${label(c.domain)})`);
+    g.style.setProperty('--c', `var(--c-${c.domain})`);
+    g.innerHTML = `<circle r="7" class="node__dot"/><text class="node__course" x="16" dy="0.35em">${esc(c.label)}</text>`;
+    svg.append(g);
+    const line = document.createElementNS(NS, 'line');
+    line.setAttribute('class', 'bond bond--course');
+    line.style.setProperty('--c', `var(--c-${c.domain})`);
+    gBonds.append(line);
+    return { c, g, line, x, y };
+  }).filter(Boolean);
+
   /* ---- highlighting ---- */
   let pinned = null;
   const highlight = ({ id = null, domain = null } = {}) => {
@@ -164,6 +190,7 @@ export function initNetwork(content, openProject) {
     pNodes.forEach((n) => n.g.classList.toggle('is-lit', !!on && (n.p.id === id || (domain && n.p.domains.includes(domain)))));
     dNodes.forEach((n) => n.g.classList.toggle('is-lit', !!on && (n.d.id === domain || (proj && proj.domains.includes(n.d.id)))));
     bonds.forEach((b) => b.line.classList.toggle('is-lit', !!on && (b.p === id || b.d === domain)));
+    cNodes.forEach((n) => { const lit = !!domain && n.c.domain === domain; n.g.classList.toggle('is-lit', lit); n.line.classList.toggle('is-lit', lit); });
   };
   const reset = () => highlight(pinned ? { domain: pinned } : {});
 
@@ -205,6 +232,14 @@ export function initNetwork(content, openProject) {
       const [x1, y1] = pos.get('d:' + b.d); const [x2, y2] = pos.get(b.p);
       b.line.setAttribute('x1', x1.toFixed(1)); b.line.setAttribute('y1', y1.toFixed(1));
       b.line.setAttribute('x2', x2.toFixed(1)); b.line.setAttribute('y2', y2.toFixed(1));
+    }
+    // Courses ride along with their field so the short bond stays straight.
+    for (const n of cNodes) {
+      const [dx, dy] = pos.get('d:' + n.c.domain); const [bx, by] = DOMAIN_POS[n.c.domain];
+      const x = n.x + dx - bx, y = n.y + dy - by;
+      n.g.setAttribute('transform', `translate(${x.toFixed(1)} ${y.toFixed(1)})`);
+      n.line.setAttribute('x1', dx.toFixed(1)); n.line.setAttribute('y1', dy.toFixed(1));
+      n.line.setAttribute('x2', x.toFixed(1)); n.line.setAttribute('y2', y.toFixed(1));
     }
   };
   draw(0);

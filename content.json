@@ -41,6 +41,28 @@
       "ph": 12.5
     }
   ],
+  "courses": [
+    {
+      "label": "AS Chemistry",
+      "domain": "chem"
+    },
+    {
+      "label": "AS Biology",
+      "domain": "bio"
+    },
+    {
+      "label": "AS Microbiology",
+      "domain": "bio"
+    },
+    {
+      "label": "Cellular Biology",
+      "domain": "bio"
+    },
+    {
+      "label": "Bioethics",
+      "domain": "bio"
+    }
+  ],
   "projects": [
     {
       "id": "oae",
