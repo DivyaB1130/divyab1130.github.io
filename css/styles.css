@@ -475,6 +475,7 @@ main > section, .contact { padding: clamp(64px, 10vw, 128px) calc(var(--gutter) 
 .resume__name { font-family: var(--serif, inherit); font-size: clamp(1.7rem, 3.4vw, 2.2rem); font-weight: 600; letter-spacing: .01em; margin: 0 0 6px; }
 .resume__contact { margin: 2px 0 0; font-size: .92rem; color: var(--muted); overflow-wrap: anywhere; }
 .resume__contact a { color: inherit; }
+.resume__print-only { display: none; }
 .resume__section { margin-top: 22px; }
 .resume__h { font: 600 .8125rem/1.4 var(--mono); text-transform: uppercase; letter-spacing: .12em; margin: 0 0 10px; padding-bottom: 4px; border-bottom: 1px solid var(--line); }
 .resume__list { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; }
@@ -508,5 +509,6 @@ main > section, .contact { padding: clamp(64px, 10vw, 128px) calc(var(--gutter) 
   .resume__list { gap: 4px; }
   .resume__entry { break-inside: avoid; }
   .resume__contact a { text-decoration: none; }
+  .resume__print-only { display: inline; }
   mark.todo { background: none; border: 1px dashed #999; }
 }

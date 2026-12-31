@@ -241,8 +241,10 @@ export function renderResume({ person, resume, contact }) {
   // then Education, Research, Activities and Skills under ruled headings.
   const contactBits = [
     isTodo(contact.email) ? '' : `<a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>`,
+    // The portfolio address only appears on the printed/PDF copy; on the site you are already here.
+    `<a class="resume__print-only" href="https://divyab1130.github.io/">divyab1130.github.io</a>`,
     ...(contact.links || []).map((l) => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>`),
-  ].filter(Boolean).join('<span aria-hidden="true"> · </span>');
+  ].filter(Boolean).map((x, k) => k ? x.replace(/^<a( class="([^"]*)")?/, (m, c, cls) => `<span class="resume__sep ${cls || ''}" aria-hidden="true"> · </span><a${c || ''}`) : x).join('');
   const entry = (title, meta, text) => `
     <li class="resume__entry">
       <div class="resume__row"><strong>${title}</strong>${meta ? `<span class="resume__meta">${meta}</span>` : ''}</div>
