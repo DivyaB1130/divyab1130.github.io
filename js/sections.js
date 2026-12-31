@@ -237,26 +237,41 @@ export function renderCuriosities(content, openProject) {
 /* ---------- Résumé data sheet ---------- */
 export function renderResume({ person, resume, contact }) {
   const list = (items, fn) => items.map(fn).join('');
+  // One column, top to bottom, like a printed résumé: name and contact line,
+  // then Education, Research, Activities and Skills under ruled headings.
+  const contactBits = [
+    isTodo(contact.email) ? '' : `<a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>`,
+    ...(contact.links || []).map((l) => `<a href="${esc(l.href)}" target="_blank" rel="noopener">${esc(l.href.replace(/^https?:\/\/(www\.)?/, '').replace(/\/$/, ''))}</a>`),
+  ].filter(Boolean).join('<span aria-hidden="true"> · </span>');
+  const entry = (title, meta, text) => `
+    <li class="resume__entry">
+      <div class="resume__row"><strong>${title}</strong>${meta ? `<span class="resume__meta">${meta}</span>` : ''}</div>
+      ${text ? `<p>${text}</p>` : ''}
+    </li>`;
   $('.resume__sheet').innerHTML = `
-    <div class="resume__print-head">
+    <header class="resume__head">
       <p class="resume__name">${esc(person.name)}</p>
-      <p class="mono">${t(person.interests)}${isTodo(contact.email) ? '' : ` · ${esc(contact.email)}`}</p>
-    </div>
-    <div class="resume__col">
-      <h3 class="stamp">Education</h3>
-      <ul class="resume__list">${list(resume.education, (e) => `<li><strong>${t(e.org)}</strong>
-        <span>${t(e.detail)}${e.showGpa && e.gpa ? ` · GPA ${esc(e.gpa)}` : ''}</span>
-        ${e.coursework?.length ? `<span class="resume__courses"><span class="mono resume__cat">Senior-year coursework</span> ${e.coursework.map(esc).join(' · ')}</span>` : ''}</li>`)}</ul>
-      <h3 class="stamp">Research</h3>
-      <ul class="resume__list">${list(resume.research, (r) => `<li><strong>${t(r.title)}</strong><span>${t(r.detail)}</span></li>`)}</ul>
-      <h3 class="stamp">Skills &amp; curricula</h3>
-      <ul class="resume__skills mono">${list(resume.skills, (s) => `<li>${t(s)}</li>`)}</ul>
-    </div>
-    <div class="resume__col">
-      <h3 class="stamp">Activities &amp; leadership</h3>
-      <ol class="resume__list resume__list--acts">${list(resume.activities, (a) => `
-        <li><strong>${t(a.role)}</strong><span class="mono resume__cat">${t(a.category)}</span><span>${t(a.text)}</span></li>`)}</ol>
-    </div>`;
+      <p class="resume__contact">${t(person.school)}</p>
+      <p class="resume__contact">${contactBits}</p>
+    </header>
+    <section class="resume__section">
+      <h3 class="resume__h">Education</h3>
+      <ul class="resume__list">${list(resume.education, (e) => entry(t(e.org),
+        `${t(e.detail)}${e.showGpa && e.gpa ? ` · GPA ${esc(e.gpa)}` : ''}`,
+        e.coursework?.length ? `<span class="resume__label">Senior-year coursework:</span> ${e.coursework.map(esc).join(', ')}` : ''))}</ul>
+    </section>
+    <section class="resume__section">
+      <h3 class="resume__h">Research</h3>
+      <ul class="resume__list">${list(resume.research, (r) => entry(t(r.title), '', t(r.detail)))}</ul>
+    </section>
+    <section class="resume__section">
+      <h3 class="resume__h">Activities &amp; leadership</h3>
+      <ul class="resume__list">${list(resume.activities, (a) => entry(t(a.role), t(a.category), t(a.text)))}</ul>
+    </section>
+    <section class="resume__section">
+      <h3 class="resume__h">Skills</h3>
+      <p class="resume__skills">${resume.skills.map((x) => t(x)).join(', ')}</p>
+    </section>`;
   document.querySelectorAll('[data-print]').forEach((b) => b.addEventListener('click', () => print()));
 }
 
