@@ -964,12 +964,12 @@
     ],
     "skills": [
       {
-        "label": "Programming",
-        "items": "Python (pandas, Gradio), Swift and SwiftUI, HTML, CSS, JavaScript, Git and GitHub"
+        "label": "Science & Lab",
+        "items": "Literature review and research synthesis, experimental design, field data collection, scientific posters"
       },
       {
-        "label": "Data & AI",
-        "items": "Data science, machine learning, retrieval-augmented generation"
+        "label": "Programming",
+        "items": "Python (pandas), Swift/SwiftUI, HTML, CSS, JavaScript, Git/GitHub, data science, machine learning"
       },
       {
         "label": "Design",
