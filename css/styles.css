@@ -238,6 +238,8 @@ main > section, .contact { padding: clamp(64px, 10vw, 128px) calc(var(--gutter) 
 .entry__margin { padding: 28px 22px; border-right: 2px solid var(--accent-graphic); color: var(--muted); display: flex; flex-direction: column; gap: 10px; }
 .entry__margin p { margin: 0; }
 .entry__no { font-size: 1.5rem; color: var(--accent); font-family: var(--serif); font-style: italic; }
+/* Long field names wrap inside the margin column instead of crossing the rule. */
+.entry__bonds .bond-tag { white-space: normal; max-width: 100%; border-radius: 11px; }
 .entry__bonds, .entry__status { list-style: none; padding: 0; margin: 4px 0 0; display: flex; flex-wrap: wrap; gap: 6px; }
 .pill { border: 1px dashed var(--accent-graphic); border-radius: 3px; padding: 3px 7px; color: var(--ink); }
 .pill span { font-weight: 500; }
