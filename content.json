@@ -862,77 +862,83 @@
     ],
     "research": [
       {
-        "title": "Ocean Alkalinity Enhancement: research synthesis",
-        "detail": "Research at Harvard, July 2026, with Una, guided by Ruth Tweedy (Harvard doctoral candidate). Poster presented at SCCUR 2026 (San Diego State University, November 21, 2026) and at IYRC Winter 2026 (December 2026)."
+        "title": "Ocean Alkalinity Enhancement for Marine Carbon Removal",
+        "detail": "Co-authored a literature review of carbonate chemistry, geological analogues, and barriers to scale during summer 2026 research at Harvard, guided by a doctoral candidate. Presented the poster at SCCUR 2026 and IYRC Winter 2026."
       },
       {
         "title": "The Planned Partition: Caste and Religion in a Divided Punjab, 1858-1947",
-        "detail": "AS Research Seminar paper, May 2026."
+        "detail": "Authored a 21-page AS Research Seminar paper (May 2026) analyzing the 1881 Census of Panjab and other primary sources to trace how colonial policy shaped the violence of 1947."
       },
       {
-        "title": "Cattails field study",
-        "detail": "Won Curiosity Quest Night, May 2024, with Josephine."
+        "title": "Cattails Field Study",
+        "detail": "Designed and built a force probe with a partner to test why cattails grow only at a pond's edge, showing that bottom firmness, not depth, explains the pattern. Won Curiosity Quest Night (May 2024)."
       }
     ],
     "activities": [
       {
         "role": "Research at Harvard, Chemistry",
         "category": "Academic",
-        "text": "Summer 2026 chemistry research guided by a Harvard doctoral candidate. Researching ocean carbon removal and Ebb Carbon clarified my interest in chemistry, climate and ocean science."
+        "text": "Completed summer 2026 chemistry research guided by a Harvard doctoral candidate, producing two collaborative projects on ocean carbon removal and the greenhouse effect."
       },
       {
         "role": "Kode With Klossy & Girls Who Code",
         "category": "Computer / Technology",
-        "text": "Returned every summer for four years, building Period 5, Hearing Hand and NorthStar and progressing from web development to AI/ML."
+        "text": "Returned for four consecutive summers, advancing from web development to AI and machine learning. Built three team projects: a menstrual-health website, an iOS app for learning ASL, and a deployed AI travel-guide chatbot."
       },
       {
         "role": "Asian Student Union, Co-Head & Accent Editor-in-Chief",
         "category": "Cultural",
-        "text": "Co-led for three years. Designed two editions of the art and literary magazine and raised $500 for relief efforts after anti-Asian violence."
+        "text": "Co-led the Asian Student Union for three years. Edited and designed two editions of its art and literary magazine and helped raise $500 for relief efforts after anti-Asian violence."
       },
       {
         "role": "Student Diversity Committee, Senior Leader & Co-Head",
         "category": "Community Service",
-        "text": "Planned speakers, films and cultural fairs with the Dean of Inclusion. Attended three DEI conferences and co-facilitated a book censorship workshop."
+        "text": "Organized speakers, film screenings, and cultural fairs with the Dean of Inclusion. Attended three DEI conferences and co-facilitated a workshop on book censorship."
       },
       {
         "role": "Model United Nations",
         "category": "Debate / Speech",
-        "text": "Rose from Vice Chair to Chair to Crisis Director. Wrote a Partition of India background guide, chaired a 15-delegate committee and attended NAIMUN twice."
+        "text": "Advanced from Vice Chair to Chair to Crisis Director. Authored a background guide on the Partition of India, chaired a 15-delegate crisis committee, and attended NAIMUN twice."
       },
       {
         "role": "Religion Teaching Assistant",
         "category": "Academic",
-        "text": "TA for Religious Thought, helping students develop and edit essays with feedback on argument, organization and ideas."
+        "text": "Supported students in Religious Thought by reviewing essay drafts and giving feedback on argument and organization."
       },
       {
         "role": "Youth Mentoring",
         "category": "Community Service",
-        "text": "Mentored 20-25 elementary students with special needs for three years through recess and activities."
+        "text": "Mentored 20-25 elementary students with special needs for three years through recess and group activities."
       },
       {
         "role": "Senior Cardinal Ambassador & Admissions Intern",
         "category": "School Spirit",
-        "text": "Led 20+ campus tours for prospective students and teaching candidates, assisted at admissions events and led virtual tours."
+        "text": "Led 20+ campus tours for prospective students and teaching candidates and supported admissions events."
       },
       {
         "role": "Yearbook Club, Leader",
         "category": "Journalism / Publication",
-        "text": "Leads 25-30 students: teaches page design, assigns and reviews pages, and coordinates with every department."
+        "text": "Lead a staff of 25-30 students: teach page design, assign and review pages, and coordinate with every department."
       },
       {
         "role": "Math Team",
         "category": "Academic",
-        "text": "Competes in two to three tournaments a year, solving advanced math problems with the team under timed conditions. The team won 1st place in the Middletown, Delaware area."
+        "text": "Compete in two to three tournaments a year, solving advanced problems with teammates under timed conditions. Won 1st place in the Middletown, Delaware area."
       }
     ],
     "skills": [
-      "Swift / SwiftUI",
-      "Python (pandas, Gradio)",
-      "Web development (KWK 2023)",
-      "Data science (KWK 2025)",
-      "AI / ML (KWK 2026)",
-      "Editorial & page design"
+      {
+        "label": "Programming",
+        "items": "Python (pandas, Gradio), Swift and SwiftUI, HTML, CSS, JavaScript, Git and GitHub"
+      },
+      {
+        "label": "Data & AI",
+        "items": "Data science, machine learning, retrieval-augmented generation"
+      },
+      {
+        "label": "Design",
+        "items": "Editorial and page design"
+      }
     ]
   },
   "contact": {

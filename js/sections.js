@@ -265,14 +265,13 @@ export function renderResume({ person, resume, contact }) {
       <ul class="resume__list">${list(resume.research, (r) => entry(t(r.title), '', t(r.detail)))}</ul>
     </section>
     <section class="resume__section">
-      <h3 class="resume__h">Activities &amp; leadership</h3>
+      <h3 class="resume__h">Activities &amp; Leadership</h3>
       <ul class="resume__list">${list(resume.activities, (a) => entry(t(a.role), t(a.category), t(a.text)))}</ul>
     </section>
     <section class="resume__section">
       <h3 class="resume__h">Skills</h3>
-      <p class="resume__skills">${resume.skills.map((x) => t(x)).join(', ')}</p>
+      <ul class="resume__list resume__list--skills">${list(resume.skills, (k) => `<li><p><span class="resume__label">${t(k.label)}:</span> ${t(k.items)}</p></li>`)}</ul>
     </section>`;
-  document.querySelectorAll('[data-print]').forEach((b) => b.addEventListener('click', () => print()));
 }
 
 /* ---------- Contact ---------- */
@@ -286,12 +285,11 @@ export function renderContact({ contact }) {
   $('.contact__body').innerHTML = `
     ${email}
     ${links ? `<p class="contact__links">${links}</p>` : ''}
-    <p><button type="button" class="btn" data-print>Save résumé as PDF</button></p>`;
+    <p><a class="btn" href="assets/docs/Divya-Bhatia-Resume.pdf" download>Download résumé (PDF)</a></p>`;
   $('.contact__body').addEventListener('click', async (e) => {
     const b = e.target.closest('[data-copy]'); if (!b) return;
     try { await navigator.clipboard.writeText(b.dataset.copy); b.textContent = 'Copied'; }
     catch { b.textContent = 'Press ⌘C'; }
     setTimeout(() => { b.textContent = 'Copy'; }, 1800);
   });
-  document.querySelectorAll('.contact [data-print]').forEach((b) => b.addEventListener('click', () => print()));
 }

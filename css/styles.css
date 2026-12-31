@@ -71,6 +71,7 @@ mark.todo {
   background: var(--ink); color: var(--bg); border: 0; border-radius: 999px;
   padding: .6em 1.2em; font-family: var(--mono); font-size: .8125rem;
 }
+a.btn { text-decoration: none; }
 .btn:hover { background: var(--accent); }
 .btn--ghost { background: transparent; color: var(--accent); border: 1px solid currentColor; padding: .3em .8em; }
 .btn--ghost:hover { background: var(--accent-fill); color: var(--ink); }
@@ -480,22 +481,26 @@ main > section, .contact { padding: clamp(64px, 10vw, 128px) calc(var(--gutter) 
 .resume__row { display: flex; justify-content: space-between; align-items: baseline; gap: 6px 20px; flex-wrap: wrap; }
 .resume__row strong { font-weight: 600; }
 .resume__meta { color: var(--muted); font-size: .9rem; font-style: italic; }
-.resume__entry p, .resume__skills { margin: 2px 0 0; color: var(--muted); font-size: .97rem; }
+.resume__list--skills { gap: 4px; }
+.resume__entry p, .resume__list--skills p { margin: 2px 0 0; color: var(--muted); font-size: .97rem; }
 .resume__label { color: var(--ink); font-weight: 500; }
 
 ::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
 
 /* ---------- print: résumé only ---------- */
 @media print {
-  @page { margin: 11mm 14mm; }
+  /* Zero page margin leaves the browser no room to print its own header and footer (URL, date, title). */
+  @page { margin: 0; }
   :root { --bg: #fff !important; --surface: #fff !important; --ink: #000 !important; --muted: #333 !important; --line: #bbb !important; --accent: #000 !important; --accent-graphic: #000 !important; }
   body { background: #fff; font-size: 10.5pt; }
   .topbar, .gauge, .skip, .contact, .project-dialog, main > section:not(#resume) { display: none !important; }
-  #resume { padding: 0 !important; }
+  #resume { padding: 10mm 14mm 0 !important; }
+  html, body, main { margin: 0 !important; padding: 0 !important; min-height: 0 !important; }
   #resume .section-head { display: none; }
   .resume__sheet { border: 0; padding: 0; max-width: none; }
   #resume { font-size: 9.5pt; line-height: 1.35; }
-  .resume__entry p, .resume__skills, .resume__contact, .resume__meta { font-size: 9.5pt; color: #222; }
+  .resume__entry p, .resume__list--skills p, .resume__contact, .resume__meta { font-size: 9.5pt; color: #222; }
+  .resume__list--skills { gap: 1px; }
   .resume__head { border-bottom-color: #000; margin-bottom: 8px; padding-bottom: 6px; }
   .resume__name { font-size: 20pt; margin-bottom: 2px; }
   .resume__section { margin-top: 9px; break-inside: auto; }
