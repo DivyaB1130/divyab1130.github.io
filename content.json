@@ -742,6 +742,30 @@
           "caption": "Field notes"
         }
       ]
+    },
+    {
+      "symbol": "Cp",
+      "name": "Calder Prize",
+      "year": "III Form",
+      "group": "recognition",
+      "detail": "Awarded at St. Andrew’s School to two III Form students for good scholarship and a commitment to the service of others.",
+      "details": [
+        "The Calder Prize is given in honor of Dr. Joseph R. Calder and Virginia Calder to two III Form students who combine the qualities of good scholarship and a commitment to the service of others."
+      ],
+      "related": [],
+      "media": []
+    },
+    {
+      "symbol": "Dw",
+      "name": "Dwight L. Wilson Scholar",
+      "year": "",
+      "group": "recognition",
+      "detail": "Named the Dwight L. Wilson Scholar by SEEDS: Access Changes Everything.",
+      "details": [
+        "SEEDS: Access Changes Everything names the Dwight L. Wilson Scholar in recognition of a strong sense of ethics, honesty and integrity; a sense of caring and concern for others; a love for education and willingness to work hard; friendliness; energy and sincerity towards the program; a humble, yet firm sense of personal values; intelligence; and the ability to have a positive impact on others."
+      ],
+      "related": [],
+      "media": []
     }
   ],
   "curiosities": {
