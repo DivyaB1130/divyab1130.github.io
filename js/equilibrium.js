@@ -128,7 +128,7 @@ function initMolecule(svg) {
     const c = P[0].q;
     let html = '';
     for (const o of P.slice(1)) {
-      // Delocalised bonds: one solid line plus a dashed partner (1⅓ bond order).
+      // Delocalized bonds: one solid line plus a dashed partner (1⅓ bond order).
       const dx = o.q[0] - c[0], dy = o.q[1] - c[1], len = Math.hypot(dx, dy) || 1, nx = -dy / len * 5, ny = dx / len * 5;
       html += `<line x1="${c[0]}" y1="${c[1]}" x2="${o.q[0]}" y2="${o.q[1]}" stroke="var(--ink)" stroke-width="3"/>`;
       html += `<line x1="${c[0] + nx}" y1="${c[1] + ny}" x2="${o.q[0] + nx}" y2="${o.q[1] + ny}" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="4 4"/>`;

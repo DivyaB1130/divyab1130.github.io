@@ -21,7 +21,7 @@ function layout(domains, projects) {
     const ds = p.domains.map((d) => DOMAIN_POS[d]);
     const cx = ds.reduce((s, d) => s + d[0], 0) / ds.length;
     const cy = ds.reduce((s, d) => s + d[1], 0) / ds.length;
-    // Single-domain products start pulled toward the centre so they don't sit on the domain.
+    // Single-domain products start pulled toward the center so they don't sit on the domain.
     const pull = ds.length === 1 ? 0.45 : 0.1;
     return { p, x: cx + (500 - cx) * pull + (rand() - 0.5) * 80, y: cy + (320 - cy) * pull + (rand() - 0.5) * 80, vx: 0, vy: 0 };
   });

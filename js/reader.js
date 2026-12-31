@@ -77,7 +77,7 @@ export async function openReader(doc, opener) {
     canvas.width = vp.width; canvas.height = vp.height;
     p.task?.cancel();
     p.task = page.render({ canvasContext: canvas.getContext('2d'), viewport: vp });
-    try { await p.task.promise; p.wrap.classList.add('is-rendered'); } catch { /* cancelled by a re-render */ }
+    try { await p.task.promise; p.wrap.classList.add('is-rendered'); } catch { /* canceled by a re-render */ }
   }
 
   // Render pages near the viewport, and track which page is mostly in view.

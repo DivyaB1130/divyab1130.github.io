@@ -67,7 +67,7 @@ index.html          page skeleton, meta/OG tags, section containers
 content.json        ALL content
 css/styles.css      layout, typography, print styles (résumé)
 js/main.js          loads content, renders sections, lazy-loads demos
-js/ph.js            scroll → pH → colour engine + side gauge (WCAG contrast enforced here)
+js/ph.js            scroll → pH → color engine + side gauge (WCAG contrast enforced here)
 js/network.js       reaction-network hero (SVG + small force layout)
 js/sections.js      notebook, archive, elements, curiosities, résumé, contact, dialog
 js/theme.js         light/dark switch with circular View Transition (the stopcock)
@@ -80,7 +80,7 @@ assets/docs/        PDFs readable on the site: slide decks, research paper, MUN 
 assets/media/       WebP images for the Achievements tiles (from Divya's own slides, magazines, paper, photos, certificates)
 ```
 
-- **Colour and accessibility.** `js/ph.js` derives every colour from the current pH. Text colours are automatically pushed toward the ink colour until they reach a 4.6:1 contrast ratio against both the background and card surfaces, so WCAG AA holds at every point of the gradient, in both themes. Non-text marks get 3:1.
+- **Color and accessibility.** `js/ph.js` derives every color from the current pH. Text colors are automatically pushed toward the ink color until they reach a 4.6:1 contrast ratio against both the background and card surfaces, so WCAG AA holds at every point of the gradient, in both themes. Non-text marks get 3:1.
 - **Motion.** Network drift, the stopcock reveal, reveal-on-scroll and the molecule's idle spin all stop under `prefers-reduced-motion`. The drift also pauses when off-screen or when the tab is hidden.
 - **Keyboard.** Every network node is a focusable button (Enter or Space opens it, focus returns on close). Domains toggle a pinned highlight. The molecule rotates with the arrow keys.
 - **Side gauge.** Works like a scrollbar on the pH scale: drag the marker, click the track, or hover to see every section as a clickable label. With keyboard focus on the marker, arrow keys step between sections and Home/End jump to the ends.

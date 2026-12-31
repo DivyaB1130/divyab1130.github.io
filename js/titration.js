@@ -1,5 +1,5 @@
 // Titration toy (lazy-loaded): 25 mL of 0.010 M HCl titrated with 0.010 M NaOH.
-// The beaker takes the real universal-indicator colour for its pH, and the
+// The beaker takes the real universal-indicator color for its pH, and the
 // curve is drawn as you go. pH comes from the charge balance, so it is exact
 // near the equivalence point too.
 
@@ -22,7 +22,7 @@ const sy = (p) => PY + PH - (p / 14) * PH;
 export default function init(el) {
   el.querySelector('.curio__note')?.remove();
   el.insertAdjacentHTML('beforeend', `
-    <p class="demo__hint">25 mL of dilute hydrochloric acid with a few drops of universal indicator. Add sodium hydroxide and watch the colour climb the scale.</p>
+    <p class="demo__hint">25 mL of dilute hydrochloric acid with a few drops of universal indicator. Add sodium hydroxide and watch the color climb the scale.</p>
     <div class="titration">
       <svg viewBox="0 0 120 170" aria-hidden="true">
         <defs><clipPath id="beaker-clip"><path d="M18 20 V150 a10 10 0 0 0 10 10 H92 a10 10 0 0 0 10 -10 V20Z"/></clipPath></defs>
@@ -30,7 +30,7 @@ export default function init(el) {
         <path class="beaker__glass" d="M10 16 H18 V150 a10 10 0 0 0 10 10 H92 a10 10 0 0 0 10 -10 V16 H110"/>
         <path d="M102 60h-8M102 90h-8M102 120h-8" stroke="var(--ink)" stroke-width="1.5"/>
       </svg>
-      <svg viewBox="0 0 360 210" role="img" aria-label="Titration curve: pH against millilitres of base added">
+      <svg viewBox="0 0 360 210" role="img" aria-label="Titration curve: pH against milliliters of base added">
         ${[0, 7, 14].map((p) => `<line class="plot__grid" x1="${PX}" x2="${PX + PW}" y1="${sy(p)}" y2="${sy(p)}"/><text class="plot__label" x="${PX - 8}" y="${sy(p) + 4}" text-anchor="end">${p}</text>`).join('')}
         ${[0, 25, 50].map((v) => `<text class="plot__label" x="${sx(v)}" y="${PY + PH + 18}" text-anchor="middle">${v} mL</text>`).join('')}
         <line class="plot__axis" x1="${PX}" x2="${PX}" y1="${PY}" y2="${PY + PH}"/>

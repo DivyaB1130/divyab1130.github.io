@@ -1,10 +1,10 @@
-// pH colour engine.
-// Maps scroll position → pH → universal-indicator colour, then derives every
-// page colour from it. Text/graphic colours are pushed toward the ink colour
+// pH color engine.
+// Maps scroll position → pH → universal-indicator color, then derives every
+// page color from it. Text/graphic colors are pushed toward the ink color
 // until they meet WCAG AA against the current background, so contrast holds
 // at every point of the gradient by construction.
 
-// Universal indicator reference colours, pH 0-14.
+// Universal indicator reference colors, pH 0-14.
 const INDICATOR = [
   '#D7191C', '#E52421', '#EE3B23', '#F26724', '#F7941D', '#F8C611', '#D8DC2A',
   '#4DB74A', '#22B46B', '#0AA9A6', '#3D8CCB', '#3853A4', '#5A51A2', '#63459D', '#462C83',
@@ -13,11 +13,11 @@ const INDICATOR = [
 const LIGHT = { paper: hexToRgb('#FAF7F0'), ink: hexToRgb('#17150F'), tint: 0.15 };
 const DARK = { paper: hexToRgb('#111014'), ink: hexToRgb('#F3EFE7'), tint: 0.17 };
 
-// Fixed pH positions for domain and element-group colours.
+// Fixed pH positions for domain and element-group colors.
 const DOMAIN_PH = { chem: 1, bio: 5.5, eng: 9.5, comm: 12.6 };
 const GROUP_PH = { program: 3, publication: 10, recognition: 13 };
 
-/* ---------- colour math ---------- */
+/* ---------- color math ---------- */
 function hexToRgb(h) { const n = parseInt(h.slice(1), 16); return [n >> 16, (n >> 8) & 255, n & 255]; }
 const toHex = (c) => '#' + c.map((v) => Math.round(v).toString(16).padStart(2, '0')).join('');
 const mix = (a, b, k) => a.map((v, i) => v + (b[i] - v) * k);
@@ -146,7 +146,7 @@ function initGaugeControl() {
 
   let dragging = false;
   gauge.addEventListener('pointerdown', (e) => {
-    if (e.button !== 0 || e.target.closest('a')) return; // section labels keep normal link behaviour
+    if (e.button !== 0 || e.target.closest('a')) return; // section labels keep normal link behavior
     e.preventDefault();
     dragging = true;
     gauge.classList.add('is-dragging');

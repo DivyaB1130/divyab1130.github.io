@@ -277,13 +277,20 @@ export function renderResume({ person, resume, contact }) {
 }
 
 /* ---------- Contact ---------- */
+// Small inline icons shown before each contact link.
+const ICONS = {
+  email: '<path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm1.6 2 7.4 5.6L19.4 7H4.6zM20 8.1l-8 6-8-6V17h16V8.1z"/>',
+  linkedin: '<path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3V9.75zM9.5 9.75h3.8v1.6h.06c.53-.95 1.83-1.95 3.76-1.95 4.02 0 4.88 2.5 4.88 5.9V21h-4v-5.1c0-1.3-.03-2.95-1.9-2.95-1.9 0-2.2 1.4-2.2 2.86V21h-4V9.75z"/>',
+  github: '<path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48v-1.7c-2.78.6-3.37-1.34-3.37-1.34-.46-1.16-1.11-1.47-1.11-1.47-.91-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.08 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.94 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.64 0 0 .84-.27 2.75 1.02a9.56 9.56 0 0 1 5 0c1.91-1.29 2.75-1.02 2.75-1.02.55 1.37.2 2.39.1 2.64.64.7 1.03 1.59 1.03 2.68 0 3.84-2.34 4.68-4.57 4.93.36.31.68.92.68 1.85V21c0 .27.18.58.69.48A10 10 0 0 0 12 2z"/>',
+};
+const icon = (name) => ICONS[name] ? `<svg class="contact__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">${ICONS[name]}</svg>` : '';
 export function renderContact({ contact }) {
   $('.contact__headline').innerHTML = t(contact.headline);
   const email = isTodo(contact.email)
     ? (skip(contact.email) ? '' : `<p class="contact__email">${t(contact.email)}</p>`)
-    : `<p class="contact__email"><a href="mailto:${esc(contact.email)}">${esc(contact.email)}</a>
+    : `<p class="contact__email"><a href="mailto:${esc(contact.email)}">${icon('email')}${esc(contact.email)}</a>
          <button type="button" class="btn btn--ghost mono" data-copy="${esc(contact.email)}">Copy</button></p>`;
-  const links = contact.links.map((l) => link(l, 'contact__link')).filter(Boolean).join('');
+  const links = contact.links.map((l) => link(l, 'contact__link').replace(/(<a [^>]*>)/, `$1${icon(l.label.toLowerCase())}`)).filter(Boolean).join('');
   $('.contact__body').innerHTML = `
     ${email}
     ${links ? `<p class="contact__links">${links}</p>` : ''}
